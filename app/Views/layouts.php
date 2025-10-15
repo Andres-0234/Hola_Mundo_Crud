@@ -27,8 +27,9 @@
             hecho con corazón en PHP MVC
         </small>
 
-        
     </footer>
+
+    <script src="<?= BASE_URL ? rtrim(BASE_URL,'/'): ''?>/assets/js/app.js"></script>
 
 </body>
 </html>
